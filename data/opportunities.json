@@ -4008,5 +4008,33 @@
     "score_max": 100,
     "identite": "EACEA - Erasmus Mundus catalogue|economic policies for new global cooperation and alliances|?",
     "first_seen_at": "2026-12-07T20:28:23+00:00"
+  },
+  {
+    "title": "European Master's in Sexology",
+    "university": "Erasmus Mundus",
+    "country": "Europe",
+    "degree": null,
+    "field": null,
+    "url": "https://www.emsex.eu/",
+    "source": "EACEA - Erasmus Mundus catalogue",
+    "type": "programs",
+    "deadline": null,
+    "funding_type": null,
+    "funding_amount": null,
+    "language": null,
+    "eligibility": [],
+    "description": "EMSEX - Project overview https://erasmus-plus.ec.europa.eu/projects/search/details/101325621",
+    "collected_at": "2026-12-10T23:44:36+00:00",
+    "score": 20,
+    "matched_criteria": [
+      "aucun terme du profil dans les informations publiées",
+      "titre European Master's in Sexology",
+      "pays Europe, hors de la liste préférée",
+      "langue non publiée"
+    ],
+    "matched": false,
+    "score_max": 100,
+    "identite": "EACEA - Erasmus Mundus catalogue|european master s in sexology|?",
+    "first_seen_at": "2026-12-10T23:44:36+00:00"
   }
 ]
